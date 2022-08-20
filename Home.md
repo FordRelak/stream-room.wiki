@@ -1,3 +1,3 @@
-# Приложение Stream Room
+# Web-app Stream Room
 
-Данное приложение предоставляет любому пользователю возможность просмотра/прослушивания медиа материалов вместе с товарищами
+This application provides any user with the opportunity to view/listen to media materials together with friends
